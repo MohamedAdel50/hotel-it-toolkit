@@ -1,5 +1,7 @@
 # Hotel IT Toolkit
 
+[![CI](https://github.com/MohamedAdel50/hotel-it-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedAdel50/hotel-it-toolkit/actions/workflows/ci.yml)
+
 Checklists and runbooks for the day-to-day IT work behind a hotel: the property management
 system, the network, the cameras, the phones, the TVs and the backups.
 
